@@ -57,6 +57,9 @@ Python, pandas, NumPy, scikit-learn
 
 ## Run
 ```bash
-pip install pandas numpy scikit-learn jupyter
+pip install -r requirements.txt
 jupyter notebook "Project_CODE.ipynb"
 ```
+
+## License
+MIT, see [LICENSE](LICENSE).
